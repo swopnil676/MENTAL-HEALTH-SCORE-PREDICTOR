@@ -124,8 +124,8 @@ FastAPI provides interactive API documentation.
 
 After starting the server, visit:
 
-- **Swagger UI:** http://127.0.0.1:8000/docs
-- **ReDoc:** http://127.0.0.1:8000/redoc
+- **Swagger UI:** https://mental-health-score-predictor-t3vo.onrender.com/docs
+- **ReDoc:** https://mental-health-score-predictor-t3vo.onrender.com/redoc
 
 ## 📊 Machine Learning Model
 
