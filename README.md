@@ -72,14 +72,12 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-The backend will run at:
+### 5. 🌐 Live URLs
 
-Live URL:
-```bash
-https://mental-health-score-predictor-t3vo.onrender.com
-```
+- **Main Web Application:** https://mental-health-score-predictor-1-ldvt.onrender.com
+- **Backend API:** https://mental-health-score-predictor-t3vo.onrender.com
 
-### 5. Open the application
+### 6. Open the application
 
 Open `index.html` in your browser while the FastAPI server is running.
 
