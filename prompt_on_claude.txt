@@ -1,0 +1,10 @@
+I have already built my FastAPI backend for a machine learning model 
+Mental Health Prediction project, The api is running on:
+
+bash:
+uvicorn main:app --reload(port = 8000)
+
+Base URL:
+http://127.0.0.1:8000
+
+and also add your .pkl file and fastapi intregated python file's code
